@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | IronHaul Heavy Services</title>
+    <meta
+      name="description"
+      content="Request a quote from IronHaul for heavy haul transport, machinery moving, or freight trucking."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <link rel="stylesheet" href="assets/style.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="container navbar__inner">
+        <a href="index.html" class="navbar__logo">
+          <svg width="38" height="38" viewBox="0 0 38 38" fill="none">
+            <rect width="38" height="38" rx="8" fill="#d97706" />
+            <path
+              d="M6 24 L14 14 L22 20 L28 14 L34 24"
+              stroke="white"
+              stroke-width="2.5"
+              stroke-linejoin="round"
+              fill="none"
+            />
+            <rect
+              x="6"
+              y="25"
+              width="26"
+              height="3"
+              rx="1.5"
+              fill="white"
+              opacity=".8"
+            />
+            <circle cx="11" cy="30" r="2.5" fill="white" />
+            <circle cx="27" cy="30" r="2.5" fill="white" />
+          </svg>
+          <div>
+            <div class="navbar__logo-text">IronHaul</div>
+            <div class="navbar__logo-sub">Heavy Services</div>
+          </div>
+        </a>
+        <nav class="navbar__nav">
+          <a href="index.html" class="navbar__link">Home</a>
+          <a href="services.html" class="navbar__link">Services</a>
+          <a href="about.html" class="navbar__link">About</a>
+          <a href="contact.html" class="navbar__link">Contact</a>
+        </nav>
+        <div class="navbar__actions">
+          <button
+            class="theme-toggle"
+            data-theme-toggle
+            aria-label="Toggle theme"
+          ></button>
+          <a href="contact.html" class="btn btn--primary btn--sm"
+            >Get a Quote</a
+          >
+          <button
+            class="navbar__toggle"
+            aria-label="Open menu"
+            aria-expanded="false"
+          >
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+      <nav class="navbar__mobile">
+        <a href="index.html" class="navbar__link">Home</a>
+        <a href="services.html" class="navbar__link">Services</a>
+        <a href="about.html" class="navbar__link">About</a>
+        <a href="contact.html" class="navbar__link">Contact</a>
+        <a
+          href="contact.html"
+          class="btn btn--primary"
+          style="margin-top: var(--space-2)"
+          >Get a Quote</a
+        >
+      </nav>
+    </header>
+
+    <section class="page-hero">
+      <div class="container--default">
+        <nav class="breadcrumb">
+          <a href="index.html">Home</a
+          ><i data-lucide="chevron-right" style="width: 14px; height: 14px"></i
+          ><span>Contact</span>
+        </nav>
+        <div class="page-hero__tag">Request a Quote</div>
+        <h1 class="page-hero__title">Let’s Move Something Heavy</h1>
+        <p class="page-hero__desc">
+          Send us your transport details and our team will reply with a quote
+          for machinery moving, freight hauling, or heavy haul service.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container--default">
+        <div class="contact-layout">
+          <div class="contact-info">
+            <div class="contact-info-card fade-in">
+              <div class="contact-info-card__icon">
+                <i data-lucide="mail" style="width: 20px; height: 20px"></i>
+              </div>
+              <div>
+                <div class="contact-info-card__label">Email</div>
+                <div class="contact-info-card__value">
+                  <a href="mailto:info@ironhaul.com">info@ironhaul.com</a>
+                </div>
+              </div>
+            </div>
+            <div class="contact-info-card fade-in">
+              <div class="contact-info-card__icon">
+                <i data-lucide="phone" style="width: 20px; height: 20px"></i>
+              </div>
+              <div>
+                <div class="contact-info-card__label">Phone</div>
+                <div class="contact-info-card__value">
+                  <a href="tel:    +6145824826"> +6145824826</a>
+                </div>
+              </div>
+            </div>
+            <div class="contact-info-card fade-in">
+              <div class="contact-info-card__icon">
+                <i data-lucide="map-pin" style="width: 20px; height: 20px"></i>
+              </div>
+              <div>
+                <div class="contact-info-card__label">Headquarters</div>
+                <div class="contact-info-card__value">
+                  480 Delaware Ct Westerville, OH 43081
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="fade-in">
+            <div class="form-card">
+              <h2
+                style="
+                  font-family: var(--font-display);
+                  font-size: var(--text-xl);
+                  font-weight: 800;
+                  margin-bottom: var(--space-2);
+                "
+              >
+                Quote Request
+              </h2>
+              <p
+                style="
+                  font-size: var(--text-sm);
+                  color: var(--color-text-muted);
+                  margin-bottom: var(--space-8);
+                "
+              >
+                Fill out the form below and we’ll get back to you with pricing
+                and availability.
+              </p>
+
+              <form id="quoteForm" novalidate>
+                <div class="form-grid">
+                  <div class="form-group">
+                    <label for="name">Full Name *</label>
+                    <input
+                      type="text"
+                      id="name"
+                      name="name"
+                      required
+                      placeholder="Your name"
+                    />
+                  </div>
+                  <div class="form-group">
+                    <label for="company">Company *</label>
+                    <input
+                      type="text"
+                      id="company"
+                      name="company"
+                      required
+                      placeholder="Company name"
+                    />
+                  </div>
+                  <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input
+                      type="email"
+                      id="email"
+                      name="email"
+                      required
+                      placeholder="you@company.com"
+                    />
+                  </div>
+                  <div class="form-group">
+                    <label for="phone">Phone *</label>
+                    <input
+                      type="tel"
+                      id="phone"
+                      name="phone"
+                      required
+                      placeholder="+1 (___) ___-____"
+                    />
+                  </div>
+                  <div class="form-group full">
+                    <label for="service">Service Needed *</label>
+                    <select id="service" name="service" required>
+                      <option value="" disabled selected>
+                        Select a service
+                      </option>
+                      <option>Heavy Haul Transport</option>
+                      <option>Freight & Logistics</option>
+                      <option>Machinery Transport</option>
+                      <option>Equipment Hauling</option>
+                      <option>Permits & Route Planning</option>
+                    </select>
+                  </div>
+                  <div class="form-group full">
+                    <label for="details">Load / Project Details *</label>
+                    <textarea
+                      id="details"
+                      name="details"
+                      required
+                      placeholder="Tell us what needs to be moved, where it’s going, weight, dimensions, deadline, and anything else we should know."
+                    ></textarea>
+                  </div>
+                  <div class="form-group full">
+                    <button
+                      type="submit"
+                      class="btn btn--accent btn--lg"
+                      style="width: 100%; justify-content: center"
+                    >
+                      <i
+                        data-lucide="send"
+                        style="width: 18px; height: 18px"
+                      ></i>
+                      Submit Quote Request
+                    </button>
+                    <p class="form-note">
+                      We reply within 24 hours. Your information stays private.
+                    </p>
+                  </div>
+                </div>
+              </form>
+
+              <div class="form-success">
+                <i
+                  data-lucide="circle-check-big"
+                  style="
+                    width: 56px;
+                    height: 56px;
+                    color: var(--color-accent);
+                    display: block;
+                    margin: 0 auto var(--space-4);
+                  "
+                ></i>
+                <h3>Request Received</h3>
+                <p
+                  style="
+                    color: var(--color-text-muted);
+                    font-size: var(--text-base);
+                  "
+                >
+                  Thanks — we’ll review your request and get back to you soon.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="container--narrow">
+        <h2 class="cta-band__title">Need a Fast Quote?</h2>
+        <p class="cta-band__sub">
+          Send the load details and our dispatch team will prepare a quote
+          quickly.
+        </p>
+        <div class="cta-band__actions">
+          <a href="contact.html" class="btn btn--white btn--lg">
+            <i data-lucide="file-text" style="width: 18px; height: 18px"></i>
+            Request a Quote
+          </a>
+          <a href="services.html" class="btn btn--outline-white btn--lg"
+            >View Services</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__grid">
+          <div class="footer__brand">
+            <a
+              href="index.html"
+              class="navbar__logo"
+              style="text-decoration: none"
+            >
+              <svg width="32" height="32" viewBox="0 0 38 38" fill="none">
+                <rect width="38" height="38" rx="8" fill="#d97706" />
+                <path
+                  d="M6 24 L14 14 L22 20 L28 14 L34 24"
+                  stroke="white"
+                  stroke-width="2.5"
+                  stroke-linejoin="round"
+                  fill="none"
+                />
+                <rect
+                  x="6"
+                  y="25"
+                  width="26"
+                  height="3"
+                  rx="1.5"
+                  fill="white"
+                  opacity=".8"
+                />
+                <circle cx="11" cy="30" r="2.5" fill="white" />
+                <circle cx="27" cy="30" r="2.5" fill="white" />
+              </svg>
+              <span class="navbar__logo-text">IronHaul</span>
+            </a>
+            <p>
+              Heavy machinery transport, freight trucking, and industrial
+              equipment hauling across 48 states.
+            </p>
+          </div>
+          <div class="footer__col">
+            <h4>Services</h4>
+            <ul class="footer__links">
+              <li>
+                <a href="services.html#heavy-haul">Heavy Haul Transport</a>
+              </li>
+              <li><a href="services.html#freight">Freight & Logistics</a></li>
+              <li><a href="services.html#machinery">Machinery Transport</a></li>
+              <li><a href="services.html#equipment">Equipment Hauling</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <h4>Company</h4>
+            <ul class="footer__links">
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="contact.html">Contact</a></li>
+              <li><a href="contact.html">Get a Quote</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <h4>Contact</h4>
+            <div class="footer__contact-info">
+              <a href="mailto:info@ironhaul.com">
+                <i data-lucide="mail" style="width: 14px; height: 14px"></i>
+                info@ironhaul.com
+              </a>
+              <a href="tel:+6145824826">
+                <i data-lucide="phone" style="width: 14px; height: 14px"></i>
+                +6145824826
+              </a>
+              <a href="#">
+                <i data-lucide="map-pin" style="width: 14px; height: 14px"></i>
+                480 Delaware Ct Westerville OH 43081
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="footer__bottom">
+          <span>© 2026 IronHaul Heavy Services. All rights reserved.</span>
+          <span>Heavy Haul · Freight · Machinery</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="assets/main.js"></script>
+  </body>
+</html>
